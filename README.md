@@ -1,2 +1,3 @@
-#**WEEKLY PROJECT**
+# ***WEEKLY PROJECT***
+
 this project is a sample weekly project of python. ihave make it to avoid repitation and practive some new codes and functions.
